@@ -1,0 +1,184 @@
+<html>
+<head>
+    
+    
+    <style>
+        body {
+            background-color: skyblue;
+        }
+        .montana1{
+            background-color: greenyellow;
+            width: 600px;
+            height: 500px;
+            border-radius: 40%;
+            position: absolute;
+            top: 90%;
+            left: 10%;
+            transform: translate(-50%, -50%);
+        }
+        .montana2{
+            background-color: rgb(31, 109, 32);
+            width: 600px;
+            height: 400px;
+            border-radius: 40%;
+            position: absolute;
+            top: 90%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .montana3{
+            background-color: rgb(5, 163, 7);
+            width: 500px;
+            height: 600px;
+            border-radius: 40%;
+            position: absolute;
+            top: 40%;
+            right: 0%;
+        }
+        .arbol{
+            background-image: url('https://static.vecteezy.com/system/resources/previews/013/452/430/non_2x/illustration-of-tree-free-png.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 300px;
+            height: 300px;
+            position: absolute;
+            top: 1%;
+            left: 80%;
+        }
+        .manzana{
+            background-image: url('https://images.vexels.com/media/users/3/145460/isolated/preview/d08a1157100d2e42f31b4a752e71c33b-ilustracion-de-manzana.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+        }
+        .manzana:nth-child(5){
+            top: 10%;
+            left: 81%;
+            animation: caer-y-rodar 4s linear forwards; 
+            
+        }
+         .manzana:nth-child(6){
+            top: 20%;
+            left: 90%;
+        }
+         .manzana:nth-child(7){
+            top: 25%;
+            left: 85%;
+        }
+         .manzana:nth-child(8){
+            top: 15%;
+            left: 87%;
+        }
+         .manzana:nth-child(9){
+            top: 10%;
+            left: 90%;
+        }
+        .sol{
+            background-image: url('https://png.pngtree.com/png-clipart/20211009/original/pngtree-sun-vector-png-image_6843198.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 200px;
+            height: 200px;
+            position: absolute;
+            top: 5%;
+            left: 5%;
+            animation: girar 20s linear infinite;
+        }
+        .newton{
+            background-image: url('https://png.pngtree.com/png-clipart/20230913/original/pngtree-isaac-newton-vector-png-image_11053070.png');
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 170px;
+            height: 170px;
+            position: absolute;
+            top: 30%;
+            left: 75%;
+        }
+        @keyframes girar {
+            0% {
+                transform: rotate(0deg);
+            }
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        .manzana:nth-child(5) {
+         top: 10%;
+        left: 81%;
+        animation: caer-y-rodar 4s linear forwards;
+    }
+
+        @keyframes caer-y-rodar {
+            0% {
+                top: 10%;
+                left: 81%;
+                transform: rotate(0deg);
+                }
+   
+            40% {
+                top: 30%;
+                left: 81%;
+                transform: rotate(0deg);
+            }
+    
+            100% {
+                top: 55%;      
+                left: 50%;      
+                transform: rotate(720deg); 
+            }
+}
+
+
+        .foco {
+            position: absolute;
+            font-size: 50px;
+            top: 20%;
+            left: 80%;
+            opacity: 0;
+            animation: aparecer 1s ease-in forwards;
+            animation-delay: 2.4s;
+        }
+
+        .gravedad {
+            position: absolute;
+            background-image: url('https://concepto.de/wp-content/uploads/2019/05/ley-de-gravitacion-universal-e1559250122299.jpg');
+            top: 25%;
+            left: 70%;
+            width: 150px;
+            height: 60px;
+            opacity: 0;
+            background-size: contain;
+            background-repeat: no-repeat;
+            animation: aparecer 1s ease-in forwards;
+            animation-delay: 3.5s;
+        }
+
+        @keyframes aparecer {
+            0%   { opacity: 0; transform: scale(0.5); }
+            60%  { opacity: 1; transform: scale(1.1); }
+            100% { opacity: 1; transform: scale(1);   }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="montana1"></div>
+    <div class="montana2"></div>
+    <div class="montana3"></div>
+    <div class="arbol"></div>
+    <div class="manzana"></div>
+    <div class="manzana"></div>
+    <div class="manzana"></div>
+    <div class="manzana"></div>
+    <div class="manzana"></div> 
+    <div class="newton"></div><!--  -->    
+    <div class="sol"></div>
+    <div class="foco">💡</div>
+    <div class="gravedad"></div>
+        
+</body>
+</html>
